@@ -1,5 +1,6 @@
 # Application-load-balancer-with-SNS-notification
 Here is the architecture Diagram of Project 
+Create an Application Load Balancer with 3 target groups. Also integrate SNS with this if possible that means If instance is stop, if instance is not working then we will get email. In that we should get details like instance id , instance state, time etc Use IAM user for this task. 
 
 <img width="940" height="428" alt="image" src="https://github.com/user-attachments/assets/d4da9f11-205b-4370-bacd-7e05a0b5ec74" />
 1. I have first created VPC and subnets with IAM user
